@@ -1,6 +1,6 @@
-# Esha Shroff — Personal Portfolio
+# Personal Portfolio Template
 
-A modern, fully responsive personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**. Features dark mode, scroll animations, and a clean developer-first aesthetic.
+A modern, fully responsive portfolio website built with **React**, **Vite**, and **Tailwind CSS**. Features dark mode, scroll animations, and a clean developer-first aesthetic. Fork this repo and make it your own.
 
 ## Live Demo
 
@@ -29,7 +29,7 @@ A modern, fully responsive personal portfolio website built with **React**, **Vi
 .
 ├── public/
 │   └── favicon.svg
-│   └── Esha_Shroff_Resume_Updated.pdf
+│   └── certificates/       ← Add your certification PDFs here
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx
@@ -69,9 +69,14 @@ cp .env.example .env
 ### 2. Edit `.env` with your real details
 
 ```env
+VITE_NAME=Your Name
+VITE_TITLE=Your Job Title
+VITE_TAGLINE=A short tagline about what you do
+VITE_LOCATION=Your City, Country
+VITE_EMAIL=your@email.com
+VITE_PHONE=+1-234-567-8900
 VITE_GITHUB_URL=https://github.com/YOUR_GITHUB_USERNAME
 VITE_LINKEDIN_URL=https://linkedin.com/in/YOUR_LINKEDIN_URL
-VITE_IBM_BADGE_URL=https://courses.cognitiveclass.ai/certificates/YOUR_CERTIFICATE_ID
 ```
 
 > **Important:** Vite only exposes env vars prefixed with `VITE_` to the client-side code. Never put passwords or API secrets in `VITE_` variables — they become part of the public JS bundle.
@@ -153,7 +158,7 @@ In your Vercel project dashboard → **Settings** → **Domains** → Add your d
 
 ## Customizing Content
 
-### Personal Links
+### Personal Info
 All personal data is sourced from `.env` variables, which are read in `src/data.js`. Update `.env` and reload the dev server.
 
 | Variable | Purpose |
@@ -161,14 +166,17 @@ All personal data is sourced from `.env` variables, which are read in `src/data.
 | `VITE_NAME` | Your full name |
 | `VITE_TITLE` | Job title shown under name |
 | `VITE_TAGLINE` | Hero section subtitle |
+| `VITE_LOCATION` | City, Country |
 | `VITE_GITHUB_URL` | GitHub profile link |
 | `VITE_LINKEDIN_URL` | LinkedIn profile link |
 | `VITE_EMAIL` | Contact email |
-| `VITE_RESUME_PDF` | Path to resume PDF in `public/` |
-| `VITE_IBM_BADGE_URL` | IBM certification badge link |
+| `VITE_PHONE` | Contact phone number |
 
 ### Projects, Experience, Skills, Certifications
 These live in `src/data.js` as plain JavaScript arrays/objects. Edit the arrays directly — no JSX changes needed.
+
+### Adding Certifications
+Place your certification PDFs in `public/certificates/` and reference them in `src/data.js`.
 
 ## Security Notes
 
