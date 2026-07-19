@@ -19,7 +19,6 @@ export const personal = {
   phone: env.VITE_PHONE || '+91-7440830048',
   github: env.VITE_GITHUB_URL || 'https://github.com/YOUR_GITHUB_USERNAME',
   linkedin: env.VITE_LINKEDIN_URL || 'https://linkedin.com/in/YOUR_LINKEDIN_URL',
-  resumePdf: env.VITE_RESUME_PDF || '/Esha_Shroff_Resume_Updated.pdf',
 }
 
 export const about = [

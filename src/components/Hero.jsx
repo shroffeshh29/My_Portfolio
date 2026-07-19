@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { HiMail, HiDocumentDownload } from 'react-icons/hi'
+import { HiMail } from 'react-icons/hi'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 import { personal } from '../data'
 
@@ -101,16 +101,6 @@ export default function Hero() {
           >
             <FaLinkedin className="w-5 h-5" />
             LinkedIn
-          </motion.a>
-          <motion.a
-            whileHover={{ scale: 1.05, borderColor: 'rgba(14,165,233,0.5)' }}
-            whileTap={{ scale: 0.95 }}
-            href={personal.resumePdf}
-            download
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-medium hover:border-primary-400 dark:hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
-          >
-            <HiDocumentDownload className="w-5 h-5" />
-            Resume
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.05, borderColor: 'rgba(14,165,233,0.5)' }}
