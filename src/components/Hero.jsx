@@ -120,7 +120,7 @@ export default function Hero() {
           transition={{ delay: 0.8, duration: 0.5 }}
           className="mt-12 flex flex-wrap items-center justify-center gap-3"
         >
-          {['Playwright', 'TypeScript', 'AI Agents', 'RAG', 'Prompt Engineering', 'Next.js'].map((tech, i) => (
+          {['Playwright', 'TypeScript', 'Postman', 'SQL', 'Jira', 'API Testing'].map((tech, i) => (
             <motion.span
               key={tech}
               initial={{ opacity: 0, scale: 0.8 }}

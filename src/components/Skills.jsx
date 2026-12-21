@@ -28,7 +28,7 @@ export default function Skills() {
             Skills & Expertise
           </h2>
           <p className="text-center text-slate-600 dark:text-slate-400 mb-16 max-w-2xl mx-auto">
-            A blend of traditional QA excellence and cutting-edge AI automation capabilities.
+            Testing, automation, and tooling I use to ship high-quality releases.
           </p>
         </AnimatedSection>
 
