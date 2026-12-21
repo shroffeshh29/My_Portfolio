@@ -40,7 +40,7 @@ export default function Projects() {
         {featured.length > 0 && (
           <div className="mb-12">
             <AnimatedSection delay={0.1}>
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className={featured.length === 1 ? 'max-w-3xl mx-auto' : 'grid grid-cols-1 lg:grid-cols-2 gap-8'}>
                 {featured.map((project) => (
                   <ProjectCard key={project.id} project={project} featured />
                 ))}

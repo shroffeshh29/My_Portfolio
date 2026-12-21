@@ -120,9 +120,11 @@ export default function Certifications() {
                     </p>
 
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-full">
-                        {cert.date}
-                      </span>
+                      {cert.date ? (
+                        <span className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-full">
+                          {cert.date}
+                        </span>
+                      ) : <span />}
                       {linkTarget && (
                         <span className="inline-flex items-center gap-1 text-sm font-medium text-primary-600 dark:text-primary-400">
                           <HiExternalLink className="w-4 h-4" />

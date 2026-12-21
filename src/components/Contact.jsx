@@ -39,7 +39,7 @@ export default function Contact() {
             Get In Touch
           </h2>
           <p className="text-center text-slate-600 dark:text-slate-400 mb-16 max-w-2xl mx-auto">
-            I am open to new opportunities, collaborations, and interesting conversations about QA, AI, and test automation.
+            I am open to new opportunities, collaborations, and interesting conversations about QA and test automation.
           </p>
         </AnimatedSection>
 
