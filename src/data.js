@@ -17,8 +17,8 @@ export const personal = {
   location: env.VITE_LOCATION || 'Bengaluru, India',
   email: env.VITE_EMAIL || 'eshashroff44@gmail.com',
   phone: env.VITE_PHONE || '+91-7440830048',
-  github: env.VITE_GITHUB_URL || 'https://github.com/YOUR_GITHUB_USERNAME',
-  linkedin: env.VITE_LINKEDIN_URL || 'https://linkedin.com/in/YOUR_LINKEDIN_URL',
+  github: env.VITE_GITHUB_URL || 'https://github.com/shroffeshh29',
+  linkedin: env.VITE_LINKEDIN_URL || 'https://www.linkedin.com/in/esha-shroff-00955a209/',
 }
 
 export const about = [
@@ -30,7 +30,7 @@ export const about = [
 export const skills = [
   {
     category: 'Test Automation',
-    items: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'API Testing', 'Regression Automation']
+    items: ['Playwright', 'JavaScript', 'TypeScript', 'Postman', 'QTest', 'Jira', 'API Testing', 'Regression Automation']
   },
   {
     category: 'AI & Automation Tools',
@@ -42,7 +42,7 @@ export const skills = [
   },
   {
     category: 'Testing & QA',
-    items: ['Manual Testing', 'Functional Testing', 'Smoke & Sanity', 'Integration Testing', 'UAT', 'Defect Management', 'Test Planning']
+    items: ['Manual Testing', 'Functional Testing', 'Regression Testing', 'Smoke & Sanity', 'Integration Testing', 'System Testing', 'UAT', 'API Testing', 'Automation Testing', 'Defect Management', 'Test Planning']
   },
   {
     category: 'Databases & Backend',
@@ -69,7 +69,7 @@ export const projects = [
     description: 'An AI-powered application that transforms Jira requirements into structured test strategies, test plans, and test cases. Reduces manual test design effort and improves QA productivity through automated test artifact generation, in-app management, export capabilities, and integrated defect creation.',
     techStack: ['Next.js 14', 'React', 'TypeScript', 'Tailwind CSS', 'JIRA REST API', 'RicePot', 'Blast'],
     github: `${githubBase}/test-strategy-buddy`,
-    liveDemo: 'https://test-strategy-buddy.vercel.app',
+    liveDemo: 'https://test-strategy-buddy-gules.vercel.app',
     featured: true,
   },
   {
@@ -110,11 +110,11 @@ export const experience = [
     location: 'Bengaluru, India',
     achievements: [
       'Received STOM (Star of the Month) × 3 recognition for sustained quality delivery and cross-functional collaboration.',
-      'Received SPOT × 2 recognition for independently owning technical go-live QA sign-offs and authoring comprehensive test suites praised for depth of coverage & edge-case precision.',
+      'Received SPOT × 4 recognition for independently owning technical go-live QA sign-offs ensuring production stability, and for authoring comprehensive test suites praised for depth of coverage & edge-case precision.',
       'Designed & executed 500+ test cases across web application and API modules for 2 enterprise banking solutions covering functional, regression, smoke/sanity, integration & UAT phases.',
       'Built Playwright + TypeScript automation suite with 200+ regression scenarios, reducing manual regression effort by ~40% per release cycle.',
       'Executed 300+ API tests via Postman — validating JSON payloads, status codes & business-rule responses across REST endpoints for fraud detection & decision management platforms.',
-      'Authored 80+ SQL queries for backend data integrity validation, ensuring UI–DB consistency and accuracy of risk-scoring outputs.',
+      'Authored 80+ SQL queries for backend data integrity validation, ensuring UI–DB consistency and accuracy of risk-scoring outputs against expected business logic.',
       'Logged & triaged 150+ defects in Jira & QTest with full requirement–test-case–defect traceability; average defect closure within 2 sprints.',
       'Contributed to QA ramp-up on 2 enterprise solutions by setting up test environments, authoring test plans & onboarding to Scrum ceremonies across 5 sprints.'
     ]
@@ -164,6 +164,26 @@ export const certifications = [
     thumbnail: '/certificates/istqb-foundation.png',
     url: '',
     description: 'Internationally recognized certification in software testing fundamentals, test design techniques, and test management. Certificate No: CTFL-149773 India.',
+  },
+  {
+    name: 'Playwright with TypeScript',
+    provider: 'Udemy',
+    date: '',
+    type: 'Certificate',
+    pdf: '',
+    thumbnail: '',
+    url: '',
+    description: 'End-to-end web test automation with Playwright and TypeScript.',
+  },
+  {
+    name: 'Software Testing Fundamentals',
+    provider: 'Udemy',
+    date: '',
+    type: 'Certificate',
+    pdf: '',
+    thumbnail: '',
+    url: '',
+    description: 'Core software testing concepts, test design techniques, and the defect lifecycle.',
   },
   {
     name: 'Introduction to Generative AI',
